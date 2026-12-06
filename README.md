@@ -49,132 +49,23 @@
 - **体检口径**：9 项信号，0–12 分
 - **最后更新**：2026-12-06
 
-## 🗂 目录结构速览
+## 🗂 骨架：13 个域 / 40 个组
 
-| 域 | 组数 | 技能数 |
-|---|---|---|
-| **短剧与影视** | 2 | 22 |
-| **视频制作** | 4 | 17 |
-| **图像与视觉设计** | 3 | 10 |
-| **内容与写作** | 4 | 14 |
-| **办公与文档** | 5 | 26 |
-| **数据与金融** | 4 | 20 |
-| **学术与研究** | 3 | 16 |
-| **编程与工程** | 3 | 20 |
-| **技能与智能体** | 2 | 12 |
-| **校园职场与考试** | 4 | 24 |
-| **效率与系统** | 2 | 11 |
-| **音频与语音** | 1 | 4 |
-| **生活与工具** | 3 | 8 |
-| **合计** | **40** | **204** |
+204 条明细不在这儿铺——每条一句话定位都在[在线货架](index.html)和 [`data/skills.json`](data/skills.json) 里。这里只给骨架，让你三十秒看清这个仓库有多大、装了什么。
 
-## 💾 全部技能（按域 → 组）
-
-### 短剧与影视 · 22 个
-
-**短剧流水线**（14） — `jimeng-drama` · `short-drama-edit` · `short-drama-novel-analyze` · `short-drama-write` · `short-drama` · `short-drama-assets` · `short-drama-breakdown` · `short-drama-develop` · `short-drama-produce` · `short-drama-review` · `short-drama-video-prompts` · `ai-manju-qc` · `short-drama-image-prompts` · `short-drama-storyboard`
-
-**小说与剧本**（8） — `doubao-novel-writing` · `novel-art` · `novel-outline` · `novel-script` · `novel-staging` · `novel-storyboard` · `novel-characters` · `tomato-weird-infinite-flow`
-
-### 视频制作 · 17 个
-
-**生成与渲染**（7） — `doubao-creative-video` · `remotion` · `stickman-video-director` · `hyperframes` · `openfilm` · `code2video` · `seedance-25`
-
-**讲解与验片**（3） — `video-generation-qa-flow` · `doubao-explainer-video` · `video-shotcraft`
-
-**剪辑与脚本**（4） — `jianying-create` · `campus-event-video-cuts` · `doubao-shortvideo-writing` · `beat-cut-qc`
-
-**媒资处理**（3） — `byted-mediakit-shared` · `byted-mediakit-video` · `byted-mediakit-image`
-
-### 图像与视觉设计 · 10 个
-
-**画面生成**（5） — `dreamina-canvas-cli` · `character-refs` · `doubao-creative-design` · `seedream-50` · `seedream-55`
-
-**界面与版式**（2） — `doubao-ui-design` · `carousel-scripter`
-
-**图表与图示**（3） — `doubao-visualization` · `excalidraw` · `processon-mindmap`
-
-### 内容与写作 · 14 个
-
-**公众号与长文**（5） — `doubao-wechat-writing` · `doubao-human-signal` · `khazix-writer` · `douyin-content-skill` · `creator-content-calendar`
-
-**资讯与阅读**（4） — `ai-news-collector` · `doubao-critical-reading-companion` · `xparse-parse` · `aihot`
-
-**文案与翻译**（3） — `speech-campaign-intro-coach` · `clarify-then-script` · `domain-consistent-translation`
-
-**引用与核查**（2） — `doubao-reference-audit` · `reference-curation`
-
-### 办公与文档 · 26 个
-
-**文档与 PDF**（6） — `word-document-processing` · `lark-doc` · `pdf-processing` · `word` · `lark-markdown` · `pdf`
-
-**表格与数据库**（2） — `sheet` · `lark-base`
-
-**演示与成稿**（3） — `course-presentation-builder` · `presentation-change-control` · `ppt`
-
-**飞书沟通与日程**（10） — `lark-im` · `lark-mail` · `lark-okr` · `lark-approval` · `lark-calendar` · `lark-contact` · `lark-meeting` · `lark-meeting-realtime` · `lark-task` · `lark-attendance`
-
-**飞书空间与知识**（5） — `lark-drive` · `lark-openapi-explorer` · `lark-whiteboard` · `lark-wiki` · `lark-workflow-standup-report`
-
-### 数据与金融 · 20 个
-
-**公司与行业**（5） — `doubao-industry-analysis` · `doubao-earnings-analysis` · `doubao-market-hotspot` · `doubao-public-company-analysis` · `doubao-announcement-analysis`
-
-**选股与资产**（3） — `doubao-wealth-planning` · `multi-stock-comparison` · `doubao-stock-screening`
-
-**实验与统计**（5） — `data-analysis-skill` · `experiment-data-analysis` · `experiment-stimulus-designer` · `quantitative-audit-recalculation` · `ab-experiment-analysis`
-
-**数据叙事与核数**（7） — `evaluation-evidence-synthesis` · `evidence-gap-mapping` · `excel-structured-analysis` · `verify-ocr-table-extraction` · `survey-report-mcp` · `verify-data-before-predict` · `data-storyteller`
-
-### 学术与研究 · 16 个
-
-**论文写作与评审**（6） — `doubao-academic-researcher` · `paper-craft-master` · `paper-review-assistant` · `doubao-academic-evaluator` · `doubao-paper-close-reading` · `doubao-academic-polish`
-
-**投稿与课题**（4） — `doubao-journal-format` · `doubao-research-proposal` · `academic-journal-submission-planning` · `proposal-bid-generation`
-
-**研究方法与检索**（6） — `hv-analysis` · `research-idea-refiner` · `research-study-designer` · `scale-maker` · `consensus` · `baixiao-academic-search`
-
-### 编程与工程 · 20 个
-
-**代码工程**（9） — `doubao-coding-optimize-performance` · `doubao-coding-review-code` · `doubao-coding-analyze-codebase` · `doubao-coding-design-solution` · `doubao-coding-develop-backend-features` · `doubao-coding-develop-frontend-features` · `doubao-coding-develop-unit-tests` · `doubao-coding-diagnose-and-fix-bugs` · `github-remote`
-
-**诊断与质量**（3） — `doubao-product-qa` · `comfyui-workflow-validation` · `first-principles-diagnosis`
-
-**网页与应用**（8） — `doubao-desktop-pet-builder` · `doubao-game-designer` · `web-3d-build-loop` · `doubao-app-builder` · `floating-novel-reader` · `html` · `neon` · `wolfram`
-
-### 技能与智能体 · 12 个
-
-**技能与工作流**（9） — `leader` · `skill-creator-for-work` · `doubao-cron-scheduler` · `neat-freak` · `record-operations-to-skill` · `prompt-workflow-design` · `superbrain-setup-wizard` · `openviking-memory` · `workbuddy-playbook`
-
-**外部检索与采集**（3） — `camscanner-mcp` · `doubao-enterprise-search` · `bocha-web-search`
-
-### 校园职场与考试 · 24 个
-
-**大学事务**（8） — `student-organize-lecture-notes` · `campus-document-writer-cn` · `campus-service-navigator` · `navigate-campus-places-and-services` · `plan-course-registration-cn` · `student-campus-purchase-digital-decision-cn` · `student-life-freshman-housing-rental-decision` · `student-prepare-campus-registration-cn`
-
-**学生干部与社团**（7） — `campus-club-advisor` · `coordinate-group-assignment` · `student-leader-workbench` · `build-club-recruitment-kit` · `college-growth-roadmap-cn` · `competition-scholarship-application` · `quiz-generator`
-
-**考试与升学**（4） — `exam-prep-coach` · `exam-interview-training` · `study-abroad-program-planning` · `cet-skill`
-
-**求职与招聘**（5） — `internship-recruiting-tracker` · `job-modeling-and-selection-design` · `resume-career-development` · `liepin-job-search` · `cover-letter-writer`
-
-### 效率与系统 · 11 个
-
-**桌面与浏览器自动化**（9） — `browser-use` · `browser-use-automation` · `computer-use-automation` · `precise-click` · `browser-operator` · `chrome-devtools` · `computer-operator` · `general-computer-use` · `octopus-rpa`
-
-**系统维护**（2） — `doubao-pc-optimizer` · `storage-analyzer`
-
-### 音频与语音 · 4 个
-
-**语音生成与转写**（4） — `doubao-record` · `seed-audio` · `byted-mediakit-audio` · `doubao-interpretation`
-
-### 生活与工具 · 8 个
-
-**命理排盘**（3） — `ziwei-doushu` · `ziwei-doushu-full` · `ziwei-doushu-quick`
-
-**出行与本地**（3） — `doubao-map-moa` · `miniapp-caocao-ride-hailing-moa` · `amap-maps-mcp`
-
-**选购与兑换**（2） — `gift-card-redemption` · `shop-scout`
+- **短剧与影视 22**：短剧流水线 14、小说与剧本 8 — 代表 `doubao-novel-writing`、`novel-art`
+- **视频制作 17**：生成与渲染 7、讲解与验片 3、剪辑与脚本 4、媒资处理 3 — 代表 `jianying-create`、`video-generation-qa-flow`
+- **图像与视觉设计 10**：画面生成 5、界面与版式 2、图表与图示 3 — 代表 `doubao-visualization`、`dreamina-canvas-cli`
+- **内容与写作 14**：公众号与长文 5、资讯与阅读 4、文案与翻译 3、引用与核查 2 — 代表 `doubao-wechat-writing`、`speech-campaign-intro-coach`
+- **办公与文档 26**：文档与 PDF 6、表格与数据库 2、演示与成稿 3、飞书沟通与日程 10、飞书空间与知识 5 — 代表 `word-document-processing`、`sheet`
+- **数据与金融 20**：公司与行业 5、选股与资产 3、实验与统计 5、数据叙事与核数 7 — 代表 `doubao-industry-analysis`、`doubao-earnings-analysis`
+- **学术与研究 16**：论文写作与评审 6、投稿与课题 4、研究方法与检索 6 — 代表 `doubao-academic-researcher`、`paper-craft-master`
+- **编程与工程 20**：代码工程 9、诊断与质量 3、网页与应用 8 — 代表 `doubao-product-qa`、`doubao-desktop-pet-builder`
+- **技能与智能体 12**：技能与工作流 9、外部检索与采集 3 — 代表 `leader`、`skill-creator-for-work`
+- **校园职场与考试 24**：大学事务 8、学生干部与社团 7、考试与升学 4、求职与招聘 5 — 代表 `student-organize-lecture-notes`、`campus-club-advisor`
+- **效率与系统 11**：桌面与浏览器自动化 9、系统维护 2 — 代表 `doubao-pc-optimizer`、`browser-use`
+- **音频与语音 4**：语音生成与转写 4 — 代表 `doubao-record`、`seed-audio`
+- **生活与工具 8**：命理排盘 3、出行与本地 3、选购与兑换 2 — 代表 `ziwei-doushu`、`ziwei-doushu-full`
 
 ---
 
@@ -273,6 +164,10 @@ skill-store/
 - 评分是单向口径的体检结果，不是质量认证，也不构成任何效果承诺。
 
 ## 📝 更新日志
+
+### v1.2（2026-12-06）
+- README 不再铺 204 条明细：改成 13 行骨架 + 每域两个代表，明细只留在页面和 JSON
+- 删掉与骨架重复的分类统计表
 
 ### v1.1（2026-12-06）
 - 分类从 13 个平铺类升级为 13 域 / 40 组两层，每件技能**显式指派**到组，不再靠关键词猜
