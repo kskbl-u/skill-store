@@ -1,160 +1,238 @@
-# 🎯 技能商店 - Skill Store
+# 🎯 技能商店 · Skill Store
 
 ![Stars](https://img.shields.io/github/stars/kskbl-u/skill-store?style=flat-square&color=c2452a) ![Forks](https://img.shields.io/github/forks/kskbl-u/skill-store?style=flat-square&color=c2452a) ![Last Commit](https://img.shields.io/github/last-commit/kskbl-u/skill-store?style=flat-square&color=c2452a) ![Issues](https://img.shields.io/github/issues/kskbl-u/skill-store?style=flat-square&color=c2452a)
-![Skills](https://img.shields.io/badge/%E6%8A%80%E8%83%BD-204%20%E4%B8%AA-c2452a?style=flat-square) ![Categories](https://img.shields.io/badge/%E5%88%86%E7%B1%BB-13%20%E7%B1%BB-17160f?style=flat-square) ![Data](https://img.shields.io/badge/%E4%BD%93%E6%A3%80-%E4%B9%9D%E9%A1%B9%E4%BF%A1%E5%8F%B7-17160f?style=flat-square)
 
-把自己电脑里的 **204 个 Agent 技能**全部摊开，一个技能一句话，说清它**干什么、什么时候用、交付什么**。
+![Skills](https://img.shields.io/badge/%E6%8A%80%E8%83%BD-204%20%E4%B8%AA-c2452a?style=flat-square) ![Domains](https://img.shields.io/badge/%E5%9F%9F-13-17160f?style=flat-square) ![Groups](https://img.shields.io/badge/%E7%BB%84-40-17160f?style=flat-square) ![Audit](https://img.shields.io/badge/%E4%BD%93%E6%A3%80-%E4%B9%9D%E9%A1%B9%E4%BF%A1%E5%8F%B7-c2452a?style=flat-square)
 
-这不是一个技能包仓库，是一张**带评分的索引**：44 个自装 + 160 个随客户端内置，按 13 类归位，附一个静态货架页和一份机器可读数据。
+> **你的 AI 里其实早就躺着一支 204 人的团队，只是从来没人给它编过目录。**
 
-> 📄 本仓库只有三件东西：清单、页面、数据。技能本体不在里面；内置部分版权归原厂商，此处仅作本机能力索引，不构成分发许可。
+这个仓库做的事很朴素：把本机 204 个 Agent 技能全部过一遍，每个写一句人话——**干什么、什么时候用、交付什么**，再按 13 个域 / 40 个组码成货架。不用记名字，翻两屏就知道该喊谁上。
+
+它不是一个技能包仓库，是一张**带评分的作战地图**：44 个自装 + 160 个随客户端内置，全部实测过体量与结构。
+
+---
+
+## 😮‍💨 先说痛点，你大概率也踩过
+
+- **装了不用**：技能装了 200 个，真到要用的时候想不起它叫 `short-drama-develop` 还是 `short-drama-write`，最后手动写完。
+- **装了不会**：名字很唬人，点开 SKILL.md 是三千字流程，读完已经不想干了。
+- **装了找不到**：两百多条平铺在一起，翻到第三屏就开始怀疑人生。
+- **装了不敢用**：不知道哪个真能交付、哪个只是半成品提示词，试错成本比自己做还高。
+
+## ✅ 所以这里给了四样东西
+
+### 1️⃣ 一句话一条命，204 条全写
+不抄 SKILL.md 原文，压成一句能读的话：它干什么、什么时候该喊它、交付长什么样。看完这一句你就知道要不要继续。
+
+### 2️⃣ 九项信号体检，满分 12
+每条都读 frontmatter、目录体量、脚本与参考文件，按四项口径打分：**场景说没说清、有没有工作流与质量门、带不带脚本与素材、体量是否可控**。分数高的直接能用，分数低的先别装——省下的是你试错的时间。
+
+### 3️⃣ 两层目录：13 个域，40 个组
+先按域找方向（我要做视频还是写论文），再看组分堆（视频里的剪辑、生成、媒资各是一堆）。每组 2–14 个，**翻一屏就是一整类活**，不用在全量列表里刨。
+
+### 4️⃣ 零依赖货架页 + 机器可读数据
+`index.html` 单文件，没构建、没 CDN、没 npm install，搜、筛、复制技能名、看评分条。丢进任何静态托管就能跑。`data/skills.json` 是唯一数据源，想接自己的前端或做二次分析，直接读它。
+
+## 🥊 它和那些 awesome-list 不一样在哪
+
+- **不是抄来的链接清单**：这 204 条来自本机真实安装的技能目录，逐条读过、量过、打过分的。
+- **不是只夸不筛**：有评分，也有实话——内置那 160 个里体量超限、场景虚的，分就低，自己会沉到组尾。
+- **不是死文档**：分类、评分、一句话全部来自 `data/skills.json`，改数据重跑一次，页面和 README 一起更新。
+- **不是只看不用**：每条都写清装哪里、怎么触发，看完就能上手，不用再翻官方文档。
 
 ## 📊 统计数据
 
-- **技能总数**: 204 个
-- **分类**: 13 类
-- **来源构成**: 自装 44 个 / 客户端内置 160 个
-- **精选推荐**: 12 个
-- **体检口径**: 9 项信号，0–12 分（场景说没说清、有没有工作流与质量门、带不带脚本与素材、体量是否可控）
-- **最后更新**: 2026-12-06
+- **技能总数**：204 个
+- **域 / 组**：13 个域 / 40 个组
+- **来源构成**：自装 44 个 / 客户端内置 160 个
+- **编辑精选**：12 个
+- **体检口径**：9 项信号，0–12 分
+- **最后更新**：2026-12-06
 
-## 🌟 核心特性
+## 🗂 目录结构速览
 
-### 🗂 一个技能一句话
-不抄 SKILL.md 的原文，把它压成一句人话：干什么、什么时候用、交付什么。204 条全部写。
+| 域 | 组数 | 技能数 |
+|---|---|---|
+| **短剧与影视** | 2 | 22 |
+| **视频制作** | 4 | 17 |
+| **图像与视觉设计** | 3 | 10 |
+| **内容与写作** | 4 | 14 |
+| **办公与文档** | 5 | 26 |
+| **数据与金融** | 4 | 20 |
+| **学术与研究** | 3 | 16 |
+| **编程与工程** | 3 | 20 |
+| **技能与智能体** | 2 | 12 |
+| **校园职场与考试** | 4 | 24 |
+| **效率与系统** | 2 | 11 |
+| **音频与语音** | 1 | 4 |
+| **生活与工具** | 3 | 8 |
+| **合计** | **40** | **204** |
 
-### 🧪 档案卡式体检
-每条读 frontmatter、目录体量、脚本与参考文件，按 9 项信号打 0–12 分。分数高的直接能用，分数低的先别装。
+## 💾 全部技能（按域 → 组）
 
-### 🖥 零依赖货架页
-`index.html` 单文件，无构建无 CDN，搜、筛、复制技能名、评分条。丢进任何静态托管都能跑。
+### 短剧与影视 · 22 个
 
-### 🔍 可检索数据
-`data/skills.json` 是唯一数据源：名称、一句定位、分类、评分、来源。想接自己的前端或做二次分析，直接读它。
+**短剧流水线**（14） — `jimeng-drama` · `short-drama-edit` · `short-drama-novel-analyze` · `short-drama-write` · `short-drama` · `short-drama-assets` · `short-drama-breakdown` · `short-drama-develop` · `short-drama-produce` · `short-drama-review` · `short-drama-video-prompts` · `ai-manju-qc` · `short-drama-image-prompts` · `short-drama-storyboard`
 
-## 💾 技能清单（204 个 · 13 类）
+**小说与剧本**（8） — `doubao-novel-writing` · `novel-art` · `novel-outline` · `novel-script` · `novel-staging` · `novel-storyboard` · `novel-characters` · `tomato-weird-infinite-flow`
 
-### 短剧与影视（22）
-从小说到成片的整条链：原著拆解 → 大纲 → 剧本 → 视觉设定 → 分镜 → 视频提示词 → 成片。
-- **novel-outline** — 小说改编短剧大纲五件套：改编说明、人物表、爽点表、分集梗概、资产清单。
-- **novel-script** — 分集梗概落成场次 + 节拍流，台词逐句带语气，时长按语速折算。
-- **novel-storyboard** — 分镜三层：段 → 分镜 → 分镜图，每段自带镜头语言与冻结关键帧提示词。
-- **short-drama-breakdown** — 拆解对标成片：集长、镜长、对白密度、下集怎么接，读出可迁移的机制。
-- **stickman-video-director** — 火柴人短片完整生产：分场、配音、配乐、剪辑。
+### 视频制作 · 17 个
 
-### 视频制作（16）
-- **jianying-create** — 剪映多轨道剪辑：口播去水词、智能包装、按稿粗剪、导出。
-- **campus-event-video-cuts** — 活动录像切成 20–30 秒可直接拼接的素材段，静音、变速、统一遮幅。
-- **code2video** — 用代码做动画与教学视频，16:9 MP4，自带配音、字幕、配乐。
-- **video-generation-qa-flow** — 视频生成前后的素材与参数检查、失败分流、成片验片。
-- **beat-cut-qc** — 按音轨重拍卡点混剪，并逐帧做成片质检。
+**生成与渲染**（7） — `doubao-creative-video` · `remotion` · `stickman-video-director` · `hyperframes` · `openfilm` · `code2video` · `seedance-25`
 
-### 图像与视觉设计（20）
-- **character-refs** — 一次出一整套角色设定：正面锚点 + 侧面 + 背面 + 细节条，系列不走形。
-- **doubao-visualization** — 趋势、占比、流程、架构、时间线，任何一种都用最合适的图讲。
-- **dreamina-canvas-cli** — 即梦画布：文生图、图生图、文生视频、智能配音，含任务管理。
-- **excalidraw** — 交互式架构图、流程图、思维导图。
+**讲解与验片**（3） — `video-generation-qa-flow` · `doubao-explainer-video` · `video-shotcraft`
 
-### 内容与写作（16）
-- **khazix-writer** — 公众号长文写作引擎，结构、节奏、案例、金句同一套手感。
-- **doubao-human-signal** — 去 AI 味：把模板腔、空泛感、机械排比一行行改掉。
-- **doubao-novel-writing** — 网文开篇、章节、大纲、人设、卖点包装与市场调查。
-- **clarify-then-script** — 口播脚本前置澄清：受众、卖点、平台、时长不到位就先问。
+**剪辑与脚本**（4） — `jianying-create` · `campus-event-video-cuts` · `doubao-shortvideo-writing` · `beat-cut-qc`
 
-### 办公与文档（19）
-- **word** — Office Word 阅读、新建、修改，含图文转 Word。
-- **sheet** — 表格全场景：读写、分析、计算、财务建模、可视化与美化。
-- **pdf-processing** — 抽取、OCR、合并、拆分、表单填写、扫描件解析。
-- **presentation-change-control** — 已有 PPT 局部增删改重排，保住页序与关键数字。
+**媒资处理**（3） — `byted-mediakit-shared` · `byted-mediakit-video` · `byted-mediakit-image`
 
-### 数据与金融（15）
-- **doubao-industry-analysis** — 行业中长期基本面：规模、产业链、竞争格局、政策、周期、三情景。
-- **doubao-earnings-analysis** — 财报深度因果：亮点、风险、超预期原因、毛利率与现金流归因。
-- **doubao-public-company-analysis** — 单公司商业模式、竞争位、财务质量、估值与风险。
-- **quantitative-audit-recalculation** — 重算合计、占比、排序、边界条件，并输出差异证据。
+### 图像与视觉设计 · 10 个
 
-### 学术与研究（16）
-- **doubao-academic-researcher** — 方向级文献调研：概念、机制、争议、代表工作与目录。
-- **paper-review-assistant** — 以期刊审稿人视角评审草稿，逐节十分制打分。
-- **research-idea-refiner** — 把模糊想法磨成可检验、有理论贡献的研究问题。
-- **first-principles-diagnosis** — 对代码库或方案做第一性原理诊断：证据报告 + 三版方案 + 最强反对意见。
+**画面生成**（5） — `dreamina-canvas-cli` · `character-refs` · `doubao-creative-design` · `seedream-50` · `seedream-55`
 
-### 编程与工程（17）
-- **doubao-coding-analyze-codebase** — 只读调查建立可核验的代码库心智模型：入口、调用链、数据流、副作用。
-- **doubao-coding-diagnose-and-fix-bugs** — 报错、崩溃、回归、间歇故障的根因定位与原因级补丁。
-- **doubao-coding-review-code** — 审 MR/PR/本地 diff，只报本次新引入且证据闭合的缺陷。
-- **web-3d-build-loop** — 单文件 three.js + 补丁脚本 + 无头实渲验收，3D 页面快速迭代。
+**界面与版式**（2） — `doubao-ui-design` · `carousel-scripter`
 
-### 技能与智能体（11）
-- **leader** — 一句话想法拆成 agent 能独立跑完的目标任务书。
-- **skill-creator-for-work** — 写高质量 Skill 的规范与模板。
-- **neat-freak** — 干完活的知识收尾：文档、规则文件、记忆对齐到线上真实状态。
-- **doubao-cron-scheduler** — 定时任务：一次性提醒、周期任务、复杂日历规则、后台监控。
+**图表与图示**（3） — `doubao-visualization` · `excalidraw` · `processon-mindmap`
 
-### 效率与系统（20）
-- **doubao-pc-optimizer** — 清垃圾、释放空间、卡顿与开机慢、帧率优化，出安全清理脚本。
-- **precise-click** — 桌面 GUI 自动化高精度点击规范：量像素、归一化、回点验证。
-- **storage-analyzer** — 只读扫描整机磁盘，找出占空间大户，分三级给可执行处置。
-- **octopus-rpa** — 零代码数据采集与 RPA 自动化。
+### 内容与写作 · 14 个
 
-### 校园职场与考试（20）
-- **cet-skill** — 四六级备考：定制计划、真题拆解、作文与翻译逐句打分批改。
-- **exam-prep-coach** — 考研、考证、课程考试的备考教练与打卡。
-- **resume-career-development** — 基于真实经历改简历，并给出职业路径。
-- **student-organize-lecture-notes** — 课堂录音、课件、板书整理成可追溯的结构化笔记。
+**公众号与长文**（5） — `doubao-wechat-writing` · `doubao-human-signal` · `khazix-writer` · `douyin-content-skill` · `creator-content-calendar`
 
-### 音频与语音（4）
-- **doubao-record** — 录音转写：会议、课堂、通话、口述，实时转文字并出纪要。
-- **seed-audio** — 用自然语言描述场景，一次生成对话、环境声、音效与配乐。
-- **doubao-interpretation** — AI 同传，边说边译。
+**资讯与阅读**（4） — `ai-news-collector` · `doubao-critical-reading-companion` · `xparse-parse` · `aihot`
 
-### 生活与工具（8）
-- **ziwei-doushu** — 三合派紫微排盘，速读与全解两档，可出 SVG/PNG 命盘。
-- **doubao-map-moa** — 地点、附近、距离耗时、公交地铁线路与导航。
-- **floating-novel-reader** — 把小说做成透明悬浮阅读器：Windows exe / 安卓 APK / iPhone 单页。
+**文案与翻译**（3） — `speech-campaign-intro-coach` · `clarify-then-script` · `domain-consistent-translation`
 
-> 剩下的一百多条不在这里展开，全部在 [`data/skills.json`](data/skills.json)，或在货架页里搜。
+**引用与核查**（2） — `doubao-reference-audit` · `reference-curation`
+
+### 办公与文档 · 26 个
+
+**文档与 PDF**（6） — `word-document-processing` · `lark-doc` · `pdf-processing` · `word` · `lark-markdown` · `pdf`
+
+**表格与数据库**（2） — `sheet` · `lark-base`
+
+**演示与成稿**（3） — `course-presentation-builder` · `presentation-change-control` · `ppt`
+
+**飞书沟通与日程**（10） — `lark-im` · `lark-mail` · `lark-okr` · `lark-approval` · `lark-calendar` · `lark-contact` · `lark-meeting` · `lark-meeting-realtime` · `lark-task` · `lark-attendance`
+
+**飞书空间与知识**（5） — `lark-drive` · `lark-openapi-explorer` · `lark-whiteboard` · `lark-wiki` · `lark-workflow-standup-report`
+
+### 数据与金融 · 20 个
+
+**公司与行业**（5） — `doubao-industry-analysis` · `doubao-earnings-analysis` · `doubao-market-hotspot` · `doubao-public-company-analysis` · `doubao-announcement-analysis`
+
+**选股与资产**（3） — `doubao-wealth-planning` · `multi-stock-comparison` · `doubao-stock-screening`
+
+**实验与统计**（5） — `data-analysis-skill` · `experiment-data-analysis` · `experiment-stimulus-designer` · `quantitative-audit-recalculation` · `ab-experiment-analysis`
+
+**数据叙事与核数**（7） — `evaluation-evidence-synthesis` · `evidence-gap-mapping` · `excel-structured-analysis` · `verify-ocr-table-extraction` · `survey-report-mcp` · `verify-data-before-predict` · `data-storyteller`
+
+### 学术与研究 · 16 个
+
+**论文写作与评审**（6） — `doubao-academic-researcher` · `paper-craft-master` · `paper-review-assistant` · `doubao-academic-evaluator` · `doubao-paper-close-reading` · `doubao-academic-polish`
+
+**投稿与课题**（4） — `doubao-journal-format` · `doubao-research-proposal` · `academic-journal-submission-planning` · `proposal-bid-generation`
+
+**研究方法与检索**（6） — `hv-analysis` · `research-idea-refiner` · `research-study-designer` · `scale-maker` · `consensus` · `baixiao-academic-search`
+
+### 编程与工程 · 20 个
+
+**代码工程**（9） — `doubao-coding-optimize-performance` · `doubao-coding-review-code` · `doubao-coding-analyze-codebase` · `doubao-coding-design-solution` · `doubao-coding-develop-backend-features` · `doubao-coding-develop-frontend-features` · `doubao-coding-develop-unit-tests` · `doubao-coding-diagnose-and-fix-bugs` · `github-remote`
+
+**诊断与质量**（3） — `doubao-product-qa` · `comfyui-workflow-validation` · `first-principles-diagnosis`
+
+**网页与应用**（8） — `doubao-desktop-pet-builder` · `doubao-game-designer` · `web-3d-build-loop` · `doubao-app-builder` · `floating-novel-reader` · `html` · `neon` · `wolfram`
+
+### 技能与智能体 · 12 个
+
+**技能与工作流**（9） — `leader` · `skill-creator-for-work` · `doubao-cron-scheduler` · `neat-freak` · `record-operations-to-skill` · `prompt-workflow-design` · `superbrain-setup-wizard` · `openviking-memory` · `workbuddy-playbook`
+
+**外部检索与采集**（3） — `camscanner-mcp` · `doubao-enterprise-search` · `bocha-web-search`
+
+### 校园职场与考试 · 24 个
+
+**大学事务**（8） — `student-organize-lecture-notes` · `campus-document-writer-cn` · `campus-service-navigator` · `navigate-campus-places-and-services` · `plan-course-registration-cn` · `student-campus-purchase-digital-decision-cn` · `student-life-freshman-housing-rental-decision` · `student-prepare-campus-registration-cn`
+
+**学生干部与社团**（7） — `campus-club-advisor` · `coordinate-group-assignment` · `student-leader-workbench` · `build-club-recruitment-kit` · `college-growth-roadmap-cn` · `competition-scholarship-application` · `quiz-generator`
+
+**考试与升学**（4） — `exam-prep-coach` · `exam-interview-training` · `study-abroad-program-planning` · `cet-skill`
+
+**求职与招聘**（5） — `internship-recruiting-tracker` · `job-modeling-and-selection-design` · `resume-career-development` · `liepin-job-search` · `cover-letter-writer`
+
+### 效率与系统 · 11 个
+
+**桌面与浏览器自动化**（9） — `browser-use` · `browser-use-automation` · `computer-use-automation` · `precise-click` · `browser-operator` · `chrome-devtools` · `computer-operator` · `general-computer-use` · `octopus-rpa`
+
+**系统维护**（2） — `doubao-pc-optimizer` · `storage-analyzer`
+
+### 音频与语音 · 4 个
+
+**语音生成与转写**（4） — `doubao-record` · `seed-audio` · `byted-mediakit-audio` · `doubao-interpretation`
+
+### 生活与工具 · 8 个
+
+**命理排盘**（3） — `ziwei-doushu` · `ziwei-doushu-full` · `ziwei-doushu-quick`
+
+**出行与本地**（3） — `doubao-map-moa` · `miniapp-caocao-ride-hailing-moa` · `amap-maps-mcp`
+
+**选购与兑换**（2） — `gift-card-redemption` · `shop-scout`
+
+---
+
+## ⭐ 精选 12：先装这 12 个
+
+| 技能 | 一句定位 | 评分 | 域 |
+|---|---|---|---|
+| **`short-drama-develop`** | 一句话把小说或梗概变成能拍的短剧方案：改编说明、人物表、爽点表、分集梗概。 | 8/12 | 短剧与影视 |
+| **`novel-storyboard`** | 分镜三层结构 段→分镜→分镜图，每段自带镜头语言和冻结关键帧提示词。 | 10/12 | 短剧与影视 |
+| **`novel-script`** | 把分集梗概落成场次＋节拍流，台词逐句带语气，时长按语速确定性折算。 | 10/12 | 短剧与影视 |
+| **`character-refs`** | 角色的正面锚点＋侧面＋背面＋细节条，一次出一整套设定图，系列不走形。 | 9/12 | 图像与视觉设计 |
+| **`khazix-writer`** | 公众号长文写作引擎：结构、节奏、案例、金句按同一套手感生成。 | 8/12 | 内容与写作 |
+| **`ziwei-doushu`** | 三合派紫微排盘引擎，速读与全解两档，能出 SVG/PNG 命盘。 | 8/12 | 生活与工具 |
+| **`first-principles-diagnosis`** | 对代码库或方案做第一性原理诊断：证据报告＋三版方案＋最强反对意见。 | 8/12 | 编程与工程 |
+| **`hyperframes`** | 用 HTML 或模板渲染成 MP4，代码即视频，批量出片不靠剪辑软件。 | 7/12 | 视频制作 |
+| **`web-3d-build-loop`** | 单文件 three.js 产物＋补丁脚本＋无头实渲验收，3D 页面快速迭代。 | 9/12 | 编程与工程 |
+| **`cet-skill`** | 四级冲刺教练：定制计划、作文翻译逐句打分批改。 | 7/12 | 校园职场与考试 |
+| **`tomato-weird-infinite-flow`** | 番茄诡异无限流与规则怪谈架构：副本体系、开篇前三章诊断。 | 7/12 | 短剧与影视 |
+| **`precise-click`** | 桌面 GUI 自动化的高精度点击规范：量像素、归一化、回点验证。 | 8/12 | 效率与系统 |
 
 ## 🚀 快速开始
 
-### 1. 看页面
+**一分钟看货架**
 
 ```bash
 git clone https://github.com/kskbl-u/skill-store.git
-cd skill-store
-python -m http.server 8080
-# 浏览器打开 http://localhost:8080
+cd skill-store && python -m http.server 8080
+# 打开 http://localhost:8080
 ```
 
-也可以直接在 GitHub 仓库的 Settings → Pages 里选 `main` / `root`，开完访问 `https://kskbl-u.github.io/skill-store/`。
+也可以直接在仓库 Settings → Pages 里选 `main` / `root`，开完访问 `https://kskbl-u.github.io/skill-store/`。
 
-### 2. 装一个技能
+**装一个技能**
 
 ```text
 把技能目录（里面必须有 SKILL.md）放进你的技能根目录：
 
-  Claude Code    ~/.claude/skills/<name>/SKILL.md
-  Codex / 通用    ~/.agents/skills/<name>/SKILL.md
-  豆包工作        <profile>/.doubao/agent_mode/workspace/.user_skills/<name>/SKILL.md
+  Claude Code     ~/.claude/skills/<name>/SKILL.md
+  Codex / 通用     ~/.agents/skills/<name>/SKILL.md
+  豆包工作         <profile>/.doubao/agent_mode/workspace/.user_skills/<name>/SKILL.md
 
 新开一个会话，Agent 就能看见它。
 ```
 
-### 3. 读数据
+**读数据做二次开发**
 
 ```bash
-# 204 条索引，字段 n / d / c / s / k
-cat data/skills.json
+cat data/skills.json      # 204 条索引，字段 n / d / c / g / s / k
 ```
 
-## 🛠 目录结构
+## 📁 仓库结构
 
 ```text
 skill-store/
 ├── README.md          商店首页
-├── index.html         零依赖货架页（搜索 / 筛选 / 复制）
+├── index.html         零依赖货架页（搜索 / 按域筛 / 复制技能名）
 └── data/
-    └── skills.json    204 条索引
+    └── skills.json    204 条索引 + 13 域 40 组结构
 ```
 
 ## 📦 数据格式
@@ -164,43 +242,18 @@ skill-store/
   "owner": "天辰",
   "generated": "2026-12-06",
   "total": 204,
-  "categories": [{ "name": "短剧与影视", "count": 22 }],
+  "domains": [
+    { "name": "短剧与影视", "count": 22,
+      "groups": [{ "name": "短剧流水线", "count": 14 }] }
+  ],
   "skills": [
-    {
-      "n": "novel-storyboard",
-      "d": "分镜三层：段 → 分镜 → 分镜图",
-      "c": "短剧与影视",
-      "s": 10,
-      "k": "自装"
-    }
+    { "n": "novel-storyboard", "d": "分镜三层：段 → 分镜 → 分镜图",
+      "c": "短剧与影视", "g": "小说与剧本", "s": 10, "k": "自装" }
   ]
 }
 ```
 
-`n` 名称 · `d` 一句定位 · `c` 分类 · `s` 评分（0–12）· `k` 来源（自装 / 内置）
-
-## 🎯 核心技能推荐
-
-### ⭐⭐⭐⭐⭐ 十分档
-
-1. **novel-storyboard** — 分镜三层结构，每段自带镜头语言与冻结关键帧。
-2. **novel-script** — 场次 + 节拍流，台词带语气，时长可折算。
-3. **novel-outline** — 小说到短剧大纲五件套。
-4. **novel-staging** — 每场开场站位，从场景图推出可站可坐的位置。
-5. **novel-art** — 场景与道具美术设定集，一致性锚点写清。
-
-### ⭐⭐⭐⭐ 九分档
-
-6. **character-refs** — 角色设定图一次出全套。
-7. **web-3d-build-loop** — three.js 产物 + 实渲验收闭环。
-8. **doubao-coding-review-code** — 只报本次新引入的真缺陷。
-9. **doubao-product-qa** — PRD 到风险用例、执行证据、发布判断。
-
-### ⭐⭐⭐ 八分档
-
-10. **khazix-writer** — 公众号长文手感。
-11. **ziwei-doushu** — 三合派排盘，两档深度。
-12. **first-principles-diagnosis** — 诊断报告 + 三版方案 + 反方意见。
+`n` 名称 · `d` 一句定位 · `c` 域 · `g` 组 · `s` 评分（0–12）· `k` 来源（自装 / 内置）
 
 ## 🔗 相关链接
 
@@ -211,18 +264,23 @@ skill-store/
 
 ## 🤝 贡献
 
-发现哪条定位写歪了、评分给高了，直接开 Issue 说一句，我改数据重跑一次就行。想加自己的技能，把 `SKILL.md` 和一句定位发过来。
+哪条定位写歪了、评分给高了，开个 Issue 说一句，我改数据重跑一次。想把自己的技能挂上货架，把 `SKILL.md` 和一句定位发过来——合适的我直接收进对应的组。
 
 ## 📄 说明与版权
 
 - 204 条里 44 条自装、160 条随客户端内置；内置技能的版权归原厂商。
 - 本仓库的清单、页面与数据是对本机能力的索引与整理，不包含也不分发这些技能的原始文件。
-- 评分是单向口径的体检结果，不是质量认证。
+- 评分是单向口径的体检结果，不是质量认证，也不构成任何效果承诺。
 
 ## 📝 更新日志
 
+### v1.1（2026-12-06）
+- 分类从 13 个平铺类升级为 13 域 / 40 组两层，每件技能**显式指派**到组，不再靠关键词猜
+- 货架页改为分组浏览：先域后组，每组一屏；搜索仍走全量平铺
+- 数据字段新增 `g`（组），`categories` 升级为 `domains[].groups`
+
 ### v1.0（2026-12-06）
-- 首次公开：204 个技能、13 类、九项体检、12 个精选
+- 首次公开：204 个技能、九项体检、12 个精选
 - 上线零依赖货架页 `index.html` 与索引 `data/skills.json`
 
 ---
