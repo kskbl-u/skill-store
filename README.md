@@ -51,21 +51,34 @@
 
 ## 🗂 骨架：13 个域 / 40 个组
 
-204 条明细不在这儿铺——每条一句话定位都在[在线货架](index.html)和 [`data/skills.json`](data/skills.json) 里。这里只给骨架，让你三十秒看清这个仓库有多大、装了什么。
+204 条明细不在这儿铺——每个域都单独开了一页，点进去就是那一整类活；一条也不想翻的，看[在线货架](index.html)或 [`data/skills.json`](data/skills.json)。
 
-- **短剧与影视 22**：短剧流水线 14、小说与剧本 8 — 代表 `doubao-novel-writing`、`novel-art`
-- **视频制作 17**：生成与渲染 7、讲解与验片 3、剪辑与脚本 4、媒资处理 3 — 代表 `jianying-create`、`video-generation-qa-flow`
-- **图像与视觉设计 10**：画面生成 5、界面与版式 2、图表与图示 3 — 代表 `doubao-visualization`、`dreamina-canvas-cli`
-- **内容与写作 14**：公众号与长文 5、资讯与阅读 4、文案与翻译 3、引用与核查 2 — 代表 `doubao-wechat-writing`、`speech-campaign-intro-coach`
-- **办公与文档 26**：文档与 PDF 6、表格与数据库 2、演示与成稿 3、飞书沟通与日程 10、飞书空间与知识 5 — 代表 `word-document-processing`、`sheet`
-- **数据与金融 20**：公司与行业 5、选股与资产 3、实验与统计 5、数据叙事与核数 7 — 代表 `doubao-industry-analysis`、`doubao-earnings-analysis`
-- **学术与研究 16**：论文写作与评审 6、投稿与课题 4、研究方法与检索 6 — 代表 `doubao-academic-researcher`、`paper-craft-master`
-- **编程与工程 20**：代码工程 9、诊断与质量 3、网页与应用 8 — 代表 `doubao-product-qa`、`doubao-desktop-pet-builder`
-- **技能与智能体 12**：技能与工作流 9、外部检索与采集 3 — 代表 `leader`、`skill-creator-for-work`
-- **校园职场与考试 24**：大学事务 8、学生干部与社团 7、考试与升学 4、求职与招聘 5 — 代表 `student-organize-lecture-notes`、`campus-club-advisor`
-- **效率与系统 11**：桌面与浏览器自动化 9、系统维护 2 — 代表 `doubao-pc-optimizer`、`browser-use`
-- **音频与语音 4**：语音生成与转写 4 — 代表 `doubao-record`、`seed-audio`
-- **生活与工具 8**：命理排盘 3、出行与本地 3、选购与兑换 2 — 代表 `ziwei-doushu`、`ziwei-doushu-full`
+- **短剧与影视 22** → [单独一页](domains/01-短剧与影视.md)
+  短剧流水线 14、小说与剧本 8 — 代表 `doubao-novel-writing`、`novel-art`
+- **视频制作 17** → [单独一页](domains/02-视频制作.md)
+  生成与渲染 7、讲解与验片 3、剪辑与脚本 4、媒资处理 3 — 代表 `jianying-create`、`video-generation-qa-flow`
+- **图像与视觉设计 10** → [单独一页](domains/03-图像与视觉设计.md)
+  画面生成 5、界面与版式 2、图表与图示 3 — 代表 `doubao-visualization`、`dreamina-canvas-cli`
+- **内容与写作 14** → [单独一页](domains/04-内容与写作.md)
+  公众号与长文 5、资讯与阅读 4、文案与翻译 3、引用与核查 2 — 代表 `doubao-wechat-writing`、`speech-campaign-intro-coach`
+- **办公与文档 26** → [单独一页](domains/05-办公与文档.md)
+  文档与 PDF 6、表格与数据库 2、演示与成稿 3、飞书沟通与日程 10、飞书空间与知识 5 — 代表 `word-document-processing`、`sheet`
+- **数据与金融 20** → [单独一页](domains/06-数据与金融.md)
+  公司与行业 5、选股与资产 3、实验与统计 5、数据叙事与核数 7 — 代表 `doubao-industry-analysis`、`doubao-earnings-analysis`
+- **学术与研究 16** → [单独一页](domains/07-学术与研究.md)
+  论文写作与评审 6、投稿与课题 4、研究方法与检索 6 — 代表 `doubao-academic-researcher`、`paper-craft-master`
+- **编程与工程 20** → [单独一页](domains/08-编程与工程.md)
+  代码工程 9、诊断与质量 3、网页与应用 8 — 代表 `doubao-product-qa`、`doubao-desktop-pet-builder`
+- **技能与智能体 12** → [单独一页](domains/09-技能与智能体.md)
+  技能与工作流 9、外部检索与采集 3 — 代表 `leader`、`skill-creator-for-work`
+- **校园职场与考试 24** → [单独一页](domains/10-校园职场与考试.md)
+  大学事务 8、学生干部与社团 7、考试与升学 4、求职与招聘 5 — 代表 `student-organize-lecture-notes`、`campus-club-advisor`
+- **效率与系统 11** → [单独一页](domains/11-效率与系统.md)
+  桌面与浏览器自动化 9、系统维护 2 — 代表 `doubao-pc-optimizer`、`browser-use`
+- **音频与语音 4** → [单独一页](domains/12-音频与语音.md)
+  语音生成与转写 4 — 代表 `doubao-record`、`seed-audio`
+- **生活与工具 8** → [单独一页](domains/13-生活与工具.md)
+  命理排盘 3、出行与本地 3、选购与兑换 2 — 代表 `ziwei-doushu`、`ziwei-doushu-full`
 
 ---
 
@@ -122,6 +135,9 @@ cat data/skills.json      # 204 条索引，字段 n / d / c / g / s / k
 skill-store/
 ├── README.md          商店首页
 ├── index.html         零依赖货架页（搜索 / 按域筛 / 复制技能名）
+├── domains/           13 份分域清单，一个域一页
+│   ├── 01-短剧与影视.md
+│   └── … 02 → 13
 └── data/
     └── skills.json    204 条索引 + 13 域 40 组结构
 ```
@@ -150,6 +166,7 @@ skill-store/
 
 - **在线货架**：[kskbl-u.github.io/skill-store](https://kskbl-u.github.io/skill-store/)（需先在 Settings → Pages 开启）
 - **仓库**：[github.com/kskbl-u/skill-store](https://github.com/kskbl-u/skill-store)
+- **分域清单**：[domains/](https://github.com/kskbl-u/skill-store/tree/main/domains)
 - **数据**：[data/skills.json](https://github.com/kskbl-u/skill-store/blob/main/data/skills.json)
 - **结构参考**：[anbeime/skill](https://github.com/anbeime/skill)
 
@@ -164,6 +181,10 @@ skill-store/
 - 评分是单向口径的体检结果，不是质量认证，也不构成任何效果承诺。
 
 ## 📝 更新日志
+
+### v1.3（2026-12-06）
+- 每个域单独一页：`domains/01-…` 到 `domains/13-…`，一个域一份清单，不再挤在一个 README 里
+- 分域页按组列表，组内按评分降序；页内有上一域 / 下一域导航
 
 ### v1.2（2026-12-06）
 - README 不再铺 204 条明细：改成 13 行骨架 + 每域两个代表，明细只留在页面和 JSON
