@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>技能商店 · 陆雷的 204 个技能</title>
+<style>
+:root{--paper:#faf8f2;--ink:#17160f;--ink2:#5c584c;--rule:#e3ddce;--accent:#c2452a;--card:#fffef9}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink)}
+body{font:15px/1.65 "PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+header{border-bottom:1px solid var(--rule);padding:54px 0 30px;margin-bottom:22px}
+.kicker{font-size:12px;letter-spacing:.22em;color:var(--accent);text-transform:uppercase;margin-bottom:14px}
+h1{font-family:"Songti SC","Source Han Serif SC",Georgia,serif;font-size:clamp(32px,5.4vw,58px);line-height:1.06;margin:0 0 14px;font-weight:600}
+h1 em{font-style:normal;color:var(--accent)}
+.lede{max-width:670px;color:var(--ink2);font-size:15.5px;margin:0}
+.stats{display:flex;flex-wrap:wrap;gap:26px;margin-top:26px;font-size:12.5px;color:var(--ink2)}
+.stats b{display:block;font-size:22px;color:var(--ink);font-family:Georgia,serif;line-height:1.25}
+.toolbar{position:sticky;top:0;z-index:20;background:rgba(250,248,242,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);padding:14px 0 12px}
+.searchrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+input[type=search]{flex:1 1 260px;min-width:190px;padding:11px 14px;font-size:15px;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:2px;outline:none;font-family:inherit}
+input[type=search]:focus{border-color:var(--accent)}
+.count{font-size:12.5px;color:var(--ink2);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{font-size:12.5px;padding:6px 11px;border:1px solid var(--rule);background:var(--card);border-radius:999px;cursor:pointer;color:var(--ink2);transition:.15s;user-select:none}
+.chip:hover{border-color:#c9c1ae;color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#faf8f2}
+.chip span{opacity:.55;margin-left:5px;font-variant-numeric:tabular-nums}
+h2.sec{font-family:"Songti SC","Source Han Serif SC",Georgia,serif;font-size:22px;margin:34px 0 4px;font-weight:600}
+h2.sec small{font-family:inherit;font-size:12.5px;color:var(--ink2);font-weight:400;margin-left:10px;letter-spacing:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:14px;margin:16px 0 40px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:3px;padding:15px 16px 12px;position:relative;transition:.16s;display:flex;flex-direction:column;gap:7px;cursor:pointer}
+.card:hover{transform:translateY(-2px);border-color:#d2c9b5}
+.card.pick{border-left:3px solid var(--accent);padding-left:14px}
+.card h3{margin:0;font-size:14px;font-weight:600;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;word-break:break-all}
+.card p{margin:0;color:var(--ink2);font-size:13.5px;line-height:1.6}
+.meta{display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:8px;font-size:11.5px;color:#8b8574}
+.tag{background:#f1ede1;color:#6b6455;padding:1.5px 7px;border-radius:2px;white-space:nowrap}
+.bar{height:3px;flex:1;background:#eee8da;border-radius:2px;overflow:hidden;min-width:28px}
+.bar i{display:block;height:100%;background:var(--accent);opacity:.75}
+footer{border-top:1px solid var(--rule);padding:34px 0 60px;color:var(--ink2);font-size:13.5px}
+footer code{background:#f1ede1;padding:1px 5px;border-radius:2px;font-size:12.5px}
+footer ol{padding-left:20px}
+.toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,16px);background:var(--ink);color:#faf8f2;font-size:13px;padding:9px 16px;border-radius:3px;opacity:0;transition:.22s;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.empty,.err{padding:60px 0;text-align:center;color:var(--ink2);display:none}
+@media(max-width:560px){header{padding:34px 0 20px}.stats{gap:18px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="kicker">Skill Store · 自建索引</div>
+    <h1>技能商店<br><em>204</em> 个技能，一句话说清</h1>
+    <p class="lede">每个技能都写明干什么、什么时候用、交付什么。按域分类，按体检评分排序——评分看四条：场景说没说清、有没有工作流与质量门、带不带脚本与参考、体量是否可控。</p>
+    <div class="stats">
+      <div><b>204</b>技能总数</div>
+      <div><b>13</b>分类</div>
+      <div><b>44</b>自装 / 160 内置</div>
+      <div><b>2026-12-06</b>数据更新</div>
+    </div>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="wrap">
+    <div class="searchrow">
+      <input id="q" type="search" placeholder="搜技能名或能力，比如 分镜 / 口播 / 紫微 / PDF" autocomplete="off">
+      <div class="count" id="count"></div>
+    </div>
+    <div class="chips" id="chips"></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section id="featured">
+    <h2 class="sec">编辑精选 <small>挑出来的 12 个，能立刻干活的</small></h2>
+    <div class="grid" id="pickGrid"></div>
+  </section>
+  <section id="list">
+    <h2 class="sec" id="listTitle">全部技能 <small>点卡片复制技能名</small></h2>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty">没有匹配的技能，换个词试试。</div>
+    <div class="err" id="err">数据没加载出来：请用 GitHub Pages 打开本页，或在目录里起一个本地服务（<code>python -m http.server</code>）后访问。</div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>怎么装</strong>
+    <ol>
+      <li>把技能目录放进你的技能根目录，文件夹里必须有 <code>SKILL.md</code>。</li>
+      <li>常见位置：<code>~/.claude/skills/&lt;name&gt;/</code>、<code>~/.agents/skills/&lt;name&gt;/</code>、豆包 <code>.user_skills/&lt;name&gt;/</code>。</li>
+      <li>新开一个会话，Agent 就能看见它。</li>
+    </ol>
+    <p style="margin-top:18px">数据：<code>data/skills.json</code> · 评分满分 12 · 内置技能版权归原厂商，仅作能力索引。</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast">已复制</div>
+
+<script>
+const PICKS = ["short-drama-develop", "novel-storyboard", "novel-script", "character-refs", "khazix-writer", "ziwei-doushu", "first-principles-diagnosis", "hyperframes", "web-3d-build-loop", "cet-skill", "tomato-weird-infinite-flow", "precise-click"];
+const state = {cat:'__ALL__', q:''};
+let DATA = null;
+
+const $ = id => document.getElementById(id);
+
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+
+function card(s, pick){
+  const pct = Math.max(8, Math.round(s.s/12*100));
+  return `<article class="card${pick?' pick':''}" data-name="${esc(s.n)}">
+    <h3>${esc(s.n)}</h3>
+    <p>${esc(s.d)}</p>
+    <div class="meta"><span class="tag">${esc(s.c)}</span><span class="tag">${esc(s.k)}</span>
+    <span class="bar"><i style="width:${pct}%"></i></span><span>${s.s}/12</span></div>
+  </article>`;
+}
+
+function buildChips(){
+  $('chips').innerHTML = `<div class="chip on" data-cat="__ALL__">全部<span>${DATA.total}</span></div>` +
+    DATA.categories.map(c=>`<div class="chip" data-cat="${esc(c.name)}">${esc(c.name)}<span>${c.count}</span></div>`).join('');
+  $('chips').querySelectorAll('.chip').forEach(el=>{
+    el.onclick = () => {
+      state.cat = el.dataset.cat;
+      $('chips').querySelectorAll('.chip').forEach(x=>x.classList.toggle('on', x===el));
+      render();
+    };
+  });
+}
+
+function render(){
+  const q = state.q.trim().toLowerCase();
+  const rows = DATA.skills.filter(s=>{
+    if(state.cat!=='__ALL__' && s.c!==state.cat) return false;
+    return !q || (s.n+' '+s.d+' '+s.c).toLowerCase().includes(q);
+  });
+  $('grid').innerHTML = rows.map(s=>card(s,false)).join('');
+  $('count').textContent = `显示 ${rows.length} / ${DATA.total}`;
+  $('empty').style.display = rows.length ? 'none' : 'block';
+  $('listTitle').innerHTML = (state.cat==='__ALL__' ? '全部技能' : esc(state.cat)) + ' <small>点卡片复制技能名</small>';
+  $('featured').style.display = (q || state.cat!=='__ALL__') ? 'none' : '';
+}
+
+function boot(){
+  const byName = Object.fromEntries(DATA.skills.map(s=>[s.n,s]));
+  $('pickGrid').innerHTML = PICKS.filter(n=>byName[n]).map(n=>card(byName[n],true)).join('');
+  buildChips(); render();
+}
+
+$('q').addEventListener('input', e=>{ state.q = e.target.value; render(); });
+
+document.addEventListener('click', e=>{
+  const c = e.target.closest('.card');
+  if(!c) return;
+  const t = c.dataset.name;
+  if(navigator.clipboard) navigator.clipboard.writeText(t).catch(()=>{});
+  const toast = $('toast');
+  toast.textContent = '已复制 ' + t; toast.classList.add('on');
+  clearTimeout(window.__tt); window.__tt = setTimeout(()=>toast.classList.remove('on'), 1400);
+});
+
+fetch('data/skills.json').then(r=>r.json()).then(d=>{ DATA = d; boot(); })
+  .catch(()=>{ $('err').style.display='block'; });
+</script>
+</body>
+</html>
