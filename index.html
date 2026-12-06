@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>技能商店 · 陆雷的 204 个技能</title>
+<title>技能商店 · 天辰的 204 个技能</title>
 <style>
 :root{--paper:#faf8f2;--ink:#17160f;--ink2:#5c584c;--rule:#e3ddce;--accent:#c2452a;--card:#fffef9}
 *{box-sizing:border-box}
@@ -107,7 +107,7 @@ let DATA = null;
 
 const $ = id => document.getElementById(id);
 
-function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function esc(s){return String(s).replace(/[&<>\"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[c]));}
 
 function card(s, pick){
   const pct = Math.max(8, Math.round(s.s/12*100));
