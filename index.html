@@ -12,10 +12,14 @@ body{font:15px/1.65 "PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Seg
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
 header{border-bottom:1px solid var(--rule);padding:54px 0 30px;margin-bottom:22px}
 .kicker{font-size:12px;letter-spacing:.22em;color:var(--accent);text-transform:uppercase;margin-bottom:14px}
-h1{font-family:"Songti SC","Source Han Serif SC",Georgia,serif;font-size:clamp(32px,5.4vw,58px);line-height:1.06;margin:0 0 14px;font-weight:600}
+h1{font-family:"Songti SC","Source Han Serif SC",Georgia,serif;font-size:clamp(30px,5.2vw,56px);line-height:1.08;margin:0 0 16px;font-weight:600}
 h1 em{font-style:normal;color:var(--accent)}
-.lede{max-width:670px;color:var(--ink2);font-size:15.5px;margin:0}
-.stats{display:flex;flex-wrap:wrap;gap:26px;margin-top:26px;font-size:12.5px;color:var(--ink2)}
+.lede{max-width:700px;color:var(--ink2);font-size:15.5px;margin:0 0 10px}
+.lede b{color:var(--ink)}
+.pain{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px 22px;margin:22px 0 0;padding:0;list-style:none;max-width:960px}
+.pain li{font-size:13.5px;color:var(--ink2);padding-left:16px;position:relative}
+.pain li:before{content:"×";position:absolute;left:0;color:var(--accent);font-weight:600}
+.stats{display:flex;flex-wrap:wrap;gap:26px;margin-top:24px;font-size:12.5px;color:var(--ink2)}
 .stats b{display:block;font-size:22px;color:var(--ink);font-family:Georgia,serif;line-height:1.25}
 .toolbar{position:sticky;top:0;z-index:20;background:rgba(250,248,242,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);padding:14px 0 12px}
 .searchrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
@@ -27,21 +31,30 @@ input[type=search]:focus{border-color:var(--accent)}
 .chip:hover{border-color:#c9c1ae;color:var(--ink)}
 .chip.on{background:var(--ink);border-color:var(--ink);color:#faf8f2}
 .chip span{opacity:.55;margin-left:5px;font-variant-numeric:tabular-nums}
-h2.sec{font-family:"Songti SC","Source Han Serif SC",Georgia,serif;font-size:22px;margin:34px 0 4px;font-weight:600}
-h2.sec small{font-family:inherit;font-size:12.5px;color:var(--ink2);font-weight:400;margin-left:10px;letter-spacing:0}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:14px;margin:16px 0 40px}
+h2.sec{font-family:"Songti SC","Source Han Serif SC",Georgia,serif;font-size:22px;margin:36px 0 4px;font-weight:600;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;border-top:1px solid var(--rule);padding-top:22px}
+h2.sec small{font-family:inherit;font-size:12.5px;color:var(--ink2);font-weight:400;letter-spacing:0}
+.grp{display:flex;align-items:center;gap:10px;margin:22px 0 0}
+.grp h3{margin:0;font-size:13px;font-weight:600;letter-spacing:.03em}
+.grp .gcount{font-size:11.5px;color:#8b8574;font-variant-numeric:tabular-nums}
+.grp .line{flex:1;height:1px;background:var(--rule)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:14px;margin:12px 0 6px}
 .card{background:var(--card);border:1px solid var(--rule);border-radius:3px;padding:15px 16px 12px;position:relative;transition:.16s;display:flex;flex-direction:column;gap:7px;cursor:pointer}
 .card:hover{transform:translateY(-2px);border-color:#d2c9b5}
 .card.pick{border-left:3px solid var(--accent);padding-left:14px}
-.card h3{margin:0;font-size:14px;font-weight:600;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;word-break:break-all}
+.card h4{margin:0;font-size:14px;font-weight:600;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;word-break:break-all}
 .card p{margin:0;color:var(--ink2);font-size:13.5px;line-height:1.6}
 .meta{display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:8px;font-size:11.5px;color:#8b8574}
 .tag{background:#f1ede1;color:#6b6455;padding:1.5px 7px;border-radius:2px;white-space:nowrap}
 .bar{height:3px;flex:1;background:#eee8da;border-radius:2px;overflow:hidden;min-width:28px}
 .bar i{display:block;height:100%;background:var(--accent);opacity:.75}
+.why{max-width:760px;margin:40px 0 0;padding:22px 24px;background:var(--card);border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:3px}
+.why h3{margin:0 0 10px;font-size:15px}
+.why ul{margin:0;padding-left:18px;color:var(--ink2);font-size:13.5px;line-height:1.85}
+.why b{color:var(--ink)}
 footer{border-top:1px solid var(--rule);padding:34px 0 60px;color:var(--ink2);font-size:13.5px}
 footer code{background:#f1ede1;padding:1px 5px;border-radius:2px;font-size:12.5px}
 footer ol{padding-left:20px}
+.cta{margin-top:16px;font-size:14px;color:var(--ink)}
 .toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,16px);background:var(--ink);color:#faf8f2;font-size:13px;padding:9px 16px;border-radius:3px;opacity:0;transition:.22s;pointer-events:none}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 .empty,.err{padding:60px 0;text-align:center;color:var(--ink2);display:none}
@@ -52,11 +65,18 @@ footer ol{padding-left:20px}
 <header>
   <div class="wrap">
     <div class="kicker">Skill Store · 自建索引</div>
-    <h1>技能商店<br><em>204</em> 个技能，一句话说清</h1>
-    <p class="lede">每个技能都写明干什么、什么时候用、交付什么。按域分类，按体检评分排序——评分看四条：场景说没说清、有没有工作流与质量门、带不带脚本与参考、体量是否可控。</p>
+    <h1>你的 AI 里躺着一支 <em>204</em> 人的团队<br>只是没人编过目录</h1>
+    <p class="lede">这个货架把它们全部摊开：每个技能<b>一句话</b>说清干什么、什么时候用、交付什么；<b>13 个域 / 40 个组</b>码好，翻两屏就知道该喊谁上。</p>
+    <ul class="pain">
+      <li>装了不用——想不起来它叫什么</li>
+      <li>装了不会——SKILL.md 三千字，读完就不想干</li>
+      <li>装了找不到——两百多条平铺，第三屏就放弃</li>
+      <li>装了不敢用——不知道哪个真能交付</li>
+    </ul>
     <div class="stats">
       <div><b>204</b>技能总数</div>
-      <div><b>13</b>分类</div>
+      <div><b>13</b>域</div>
+      <div><b>40</b>组</div>
       <div><b>44</b>自装 / 160 内置</div>
       <div><b>2026-12-06</b>数据更新</div>
     </div>
@@ -75,15 +95,25 @@ footer ol{padding-left:20px}
 
 <main class="wrap">
   <section id="featured">
-    <h2 class="sec">编辑精选 <small>挑出来的 12 个，能立刻干活的</small></h2>
+    <h2 class="sec" style="border-top:none;padding-top:0">先装这 12 个 <small>挑出来的，能立刻干活的</small></h2>
     <div class="grid" id="pickGrid"></div>
   </section>
   <section id="list">
     <h2 class="sec" id="listTitle">全部技能 <small>点卡片复制技能名</small></h2>
-    <div class="grid" id="grid"></div>
+    <div id="body"></div>
     <div class="empty" id="empty">没有匹配的技能，换个词试试。</div>
     <div class="err" id="err">数据没加载出来：请用 GitHub Pages 打开本页，或在目录里起一个本地服务（<code>python -m http.server</code>）后访问。</div>
   </section>
+
+  <div class="why">
+    <h3>凭什么信这份目录</h3>
+    <ul>
+      <li><b>不是抄来的链接清单</b>：204 条来自本机真实安装的技能目录，逐条读过、量过体量、打过分的。</li>
+      <li><b>不是只夸不筛</b>：九项信号打 0–12 分，场景虚、体量超限的分数就低，自己会沉到组尾。</li>
+      <li><b>不是死文档</b>：分类、评分、一句话全部来自 <code>data/skills.json</code>，改数据重跑一次，页面和 README 一起更新。</li>
+      <li><b>不是看完就完</b>：每条都写清装哪里、怎么触发，点一下复制技能名，装上就能用。</li>
+    </ul>
+  </div>
 </main>
 
 <footer>
@@ -94,7 +124,8 @@ footer ol{padding-left:20px}
       <li>常见位置：<code>~/.claude/skills/&lt;name&gt;/</code>、<code>~/.agents/skills/&lt;name&gt;/</code>、豆包 <code>.user_skills/&lt;name&gt;/</code>。</li>
       <li>新开一个会话，Agent 就能看见它。</li>
     </ol>
-    <p style="margin-top:18px">数据：<code>data/skills.json</code> · 评分满分 12 · 内置技能版权归原厂商，仅作能力索引。</p>
+    <p class="cta">觉得有用就点个 Star，加了新技能我会继续往里塞。</p>
+    <p style="margin-top:14px">数据：<code>data/skills.json</code> · 字段 <code>n / d / c 域 / g 组 / s 评分 / k 来源</code> · 评分满分 12 · 内置技能版权归原厂商，仅作能力索引。</p>
   </div>
 </footer>
 
@@ -102,29 +133,33 @@ footer ol{padding-left:20px}
 
 <script>
 const PICKS = ["short-drama-develop", "novel-storyboard", "novel-script", "character-refs", "khazix-writer", "ziwei-doushu", "first-principles-diagnosis", "hyperframes", "web-3d-build-loop", "cet-skill", "tomato-weird-infinite-flow", "precise-click"];
-const state = {cat:'__ALL__', q:''};
+const state = {dom:'__ALL__', q:''};
 let DATA = null;
-
 const $ = id => document.getElementById(id);
 
-function esc(s){return String(s).replace(/[&<>\"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[c]));}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 
 function card(s, pick){
   const pct = Math.max(8, Math.round(s.s/12*100));
   return `<article class="card${pick?' pick':''}" data-name="${esc(s.n)}">
-    <h3>${esc(s.n)}</h3>
+    <h4>${esc(s.n)}</h4>
     <p>${esc(s.d)}</p>
-    <div class="meta"><span class="tag">${esc(s.c)}</span><span class="tag">${esc(s.k)}</span>
+    <div class="meta"><span class="tag">${esc(s.g)}</span><span class="tag">${esc(s.k)}</span>
     <span class="bar"><i style="width:${pct}%"></i></span><span>${s.s}/12</span></div>
   </article>`;
 }
 
+function groupBlock(title, rows){
+  return `<div class="grp"><h3>${esc(title)}</h3><span class="gcount">${rows.length}</span><span class="line"></span></div>
+    <div class="grid">${rows.map(s=>card(s,false)).join('')}</div>`;
+}
+
 function buildChips(){
-  $('chips').innerHTML = `<div class="chip on" data-cat="__ALL__">全部<span>${DATA.total}</span></div>` +
-    DATA.categories.map(c=>`<div class="chip" data-cat="${esc(c.name)}">${esc(c.name)}<span>${c.count}</span></div>`).join('');
+  $('chips').innerHTML = `<div class="chip on" data-dom="__ALL__">全部<span>${DATA.total}</span></div>` +
+    DATA.domains.map(d=>`<div class="chip" data-dom="${esc(d.name)}">${esc(d.name)}<span>${d.count}</span></div>`).join('');
   $('chips').querySelectorAll('.chip').forEach(el=>{
     el.onclick = () => {
-      state.cat = el.dataset.cat;
+      state.dom = el.dataset.dom;
       $('chips').querySelectorAll('.chip').forEach(x=>x.classList.toggle('on', x===el));
       render();
     };
@@ -133,15 +168,32 @@ function buildChips(){
 
 function render(){
   const q = state.q.trim().toLowerCase();
-  const rows = DATA.skills.filter(s=>{
-    if(state.cat!=='__ALL__' && s.c!==state.cat) return false;
-    return !q || (s.n+' '+s.d+' '+s.c).toLowerCase().includes(q);
-  });
-  $('grid').innerHTML = rows.map(s=>card(s,false)).join('');
-  $('count').textContent = `显示 ${rows.length} / ${DATA.total}`;
-  $('empty').style.display = rows.length ? 'none' : 'block';
-  $('listTitle').innerHTML = (state.cat==='__ALL__' ? '全部技能' : esc(state.cat)) + ' <small>点卡片复制技能名</small>';
-  $('featured').style.display = (q || state.cat!=='__ALL__') ? 'none' : '';
+  const hit = s => !q || (s.n+' '+s.d+' '+s.g+' '+s.c).toLowerCase().includes(q);
+  const doms = DATA.domains.filter(d=>state.dom==='__ALL__' || d.name===state.dom);
+  let out = [], shown = 0;
+
+  if (q) {
+    const rows = DATA.skills.filter(hit);
+    shown = rows.length;
+    out.push(`<div class="grid" style="margin-top:20px">${rows.map(s=>card(s,false)).join('')}</div>`);
+  } else {
+    doms.forEach(d=>{
+      const inDom = DATA.skills.filter(s=>s.c===d.name);
+      shown += inDom.length;
+      out.push(`<h2 class="sec">${esc(d.name)} <small>${d.count} 个 · ${d.groups.length} 组</small></h2>`);
+      d.groups.forEach(g=>{
+        const rows = inDom.filter(s=>s.g===g.name);
+        if (rows.length) out.push(groupBlock(g.name, rows));
+      });
+    });
+  }
+
+  $('body').innerHTML = out.join('');
+  $('count').textContent = `显示 ${shown} / ${DATA.total}`;
+  $('empty').style.display = shown ? 'none' : 'block';
+  $('listTitle').innerHTML = (state.dom==='__ALL__' ? '全部技能' : esc(state.dom)) +
+    ' <small>' + (q ? '搜索结果' : '点卡片复制技能名') + '</small>';
+  $('featured').style.display = (q || state.dom!=='__ALL__') ? 'none' : '';
 }
 
 function boot(){
