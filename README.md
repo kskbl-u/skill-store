@@ -161,7 +161,7 @@ skill-store/
 
 ```json
 {
-  "owner": "陆雷",
+  "owner": "天辰",
   "generated": "2026-12-06",
   "total": 204,
   "categories": [{ "name": "短剧与影视", "count": 22 }],
@@ -227,4 +227,4 @@ skill-store/
 
 ---
 
-**维护者**：陆雷 · [GitHub](https://github.com/kskbl-u)
+**维护者**：天辰 · [GitHub](https://github.com/kskbl-u)
